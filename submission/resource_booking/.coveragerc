@@ -1,0 +1,23 @@
+[coverage:run]
+branch = True
+source = addons/resource_booking
+
+[report]
+omit =
+    */tests/*
+    */__init__.py
+    */__manifest__.py
+    */static/*
+    */views/*
+    */security/*
+    */data/*
+    */controllers/*
+    */models/__init__.py
+    */models/resource_type.py
+    */models/timeslot.py
+
+[html]
+directory = coverage_report/html
+
+[xml]
+output = coverage_report/coverage.xml

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="resource_type_conference" model="resource.type">
+        <field name="name">PKFOKAM Conference Room</field>
+        <field name="description">The Pkf conf room equipped for meetings and conferences, and TV.</field>
+    </record>
+    <record id="resource_type_meeting_room" model="resource.type">
+        <field name="name">Football Stadium</field>
+        <field name="description">For a Weeding ceremony on Wednesday.</field>
+    </record>
+    <record id="resource_type_office" model="resource.type">
+        <field name="name">The Office Space</field>
+        <field name="description">The office space for work only related stuff.</field>
+    </record>
+</odoo>
