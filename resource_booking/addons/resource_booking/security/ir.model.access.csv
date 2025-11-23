@@ -1,4 +1,0 @@
-id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
-access_booking_all,Booking Access,model_resource_booking,,1,1,1,1
-access_timeslot_all,Timeslot Access,model_resource_booking_timeslot,,1,1,1,1
-access_resource_type_all,Resource Type Access,model_resource_type,,1,1,1,1
